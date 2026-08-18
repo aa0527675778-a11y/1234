@@ -1,2 +1,3 @@
-# 1234
-Nehdar V2 website and admin system
+# Nehdar V2
+
+Clean Next.js 16 starter for Vercel.
